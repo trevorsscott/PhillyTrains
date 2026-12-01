@@ -55,7 +55,7 @@
 				TRENCHED: 0.5,
 				RAMP: 0.5
 			},
-			appearance: { color: "#F26100" },
+			appearance: { color: "#f26100" },
 			maxOverpassSpan: 150,
 			compatibleTrackTypes: ["heavy-metro", "PATCO"],
 			portalCost: 10000000, 
@@ -110,7 +110,7 @@
 				TRENCHED: 0.5,
 				RAMP: 0.5
 			},
-			appearance: { color: "#F26100" },
+			appearance: { color: "#C81F3C" },
 			maxOverpassSpan: 150,
 			compatibleTrackTypes: ["heavy-metro", "PATCO", "commuter-rail-diesel"],
 			portalCost: 10000000,
@@ -166,7 +166,7 @@
 				RAMP: 0.47
 			},
 			compatibleTrackTypes: ["M4", "tram", "light-rail"],
-			appearance: { color: "#1C9AD6" },
+			appearance: { color: "#1c9ad6" },
 			portalCost: 10000000,
 			rampCost: 5000000,
 			allowGradeCrossing: false,
@@ -283,7 +283,7 @@
 				RAMP: 0.5
 			},
 			compatibleTrackTypes: ["GTW 2/6"],
-			appearance: { color: "#0055A4" },
+			appearance: { color: "#164634" },
 			portalCost: 10000000,
 			rampCost: 5000000,
 			allowGradeRoadCrossing: true,
@@ -345,7 +345,7 @@
 				RAMP: 0.43
 			},
 			compatibleTrackTypes: ["M4", "tram", "light-rail"],
-			appearance: { color: "#0094FF" },
+			appearance: { color: "#fcd602" },
 			portalCost: 10000000,
 			rampCost: 5000000,
 			allowGradeRoadCrossing: true,
@@ -406,7 +406,7 @@
 				RAMP: 0.43
 			},
 			compatibleTrackTypes: ["M4", "tram", "light-rail"],
-			appearance: { color: "#0094FF" },
+			appearance: { color: "#5a960a" },
 			portalCost: 10000000,
 			rampCost: 5000000,
 			allowGradeRoadCrossing: true,
@@ -466,7 +466,7 @@
 				TRENCHED: 0.5,
 				RAMP: 0.5
 			},
-			compatibleTrackTypes: ["commuter-rail", "Silver-IV", "commuter-rail-diesel", "ACS-AM", "ACS-64"],
+			compatibleTrackTypes: ["commuter-rail", "Silver-IV", "commuter-rail-diesel", "ACS-AM", "ACS-SEPA"],
 			appearance: { color: "#4C748C" },
 			portalCost: 10000000,
 			rampCost: 5000000,
@@ -529,7 +529,7 @@
 				TRENCHED: 0.5,
 				RAMP: 0.5
 			},
-			compatibleTrackTypes: ["commuter-rail", "Silver-IV", "commuter-rail-diesel", "ACS-AM", "ACS-64"],
+			compatibleTrackTypes: ["commuter-rail", "Silver-IV", "commuter-rail-diesel", "ACS-AM", "ACS-SEPA"],
 			appearance: { color: "#4C748C" },
 			portalCost: 10000000,
 			rampCost: 5000000,
@@ -593,7 +593,7 @@
 				RAMP: 0.5
 			},
 			compatibleTrackTypes: ["ACS-AM", "ACS-SEPA", "commuter-rail-diesel", "commuter-rail", "Silver-IV"],
-			appearance: { color: "#00A3E3" },
+			appearance: { color: "#4C748C" },
 			portalCost: 10000000,
 			rampCost: 5000000,
 			allowGradeCrossing: true,
@@ -655,7 +655,7 @@
 				RAMP: 0.5
 			},
 			compatibleTrackTypes: ["commuter-rail-diesel", "ACS-AM", "ACS-SEPA", "commuter-rail", "Silver-IV", "PATCO"],
-			appearance: { color: "#00A3E3" },
+			appearance: { color: "#005DAA" },
 			portalCost: 10000000,
 			rampCost: 5000000,
 			allowGradeCrossing: true,
@@ -718,7 +718,7 @@
 				RAMP: 0.5
 			},
 			compatibleTrackTypes: ["ACS-AM", "ACS-SEPA", "commuter-rail-diesel", "commuter-rail", "Silver-IV"],
-			appearance: { color: "#00A3E3" },
+			appearance: { color: "#00537E" },
 			portalCost: 10000000,
 			rampCost: 5000000,
 			allowGradeCrossing: true,
